@@ -596,80 +596,80 @@
   },
   {
     "date": "2026-11-18",
-    "comment": "Maintaining",
-    "shortTermLoad": 39,
-    "longTermLoad": 41,
-    "loadRatio": 0.95
+    "comment": "Optimized",
+    "shortTermLoad": 44,
+    "longTermLoad": 42,
+    "loadRatio": 1.04
   },
   {
     "date": "2026-11-19",
     "comment": "Maintaining",
-    "shortTermLoad": 34,
-    "longTermLoad": 40,
-    "loadRatio": 0.85
+    "shortTermLoad": 38,
+    "longTermLoad": 41,
+    "loadRatio": 0.92
   },
   {
     "date": "2026-11-20",
-    "comment": "Performance",
-    "shortTermLoad": 29,
-    "longTermLoad": 39,
-    "loadRatio": 0.74
+    "comment": "Maintaining",
+    "shortTermLoad": 32,
+    "longTermLoad": 40,
+    "loadRatio": 0.8
   },
   {
     "date": "2026-11-21",
     "comment": "Performance",
-    "shortTermLoad": 25,
-    "longTermLoad": 38,
-    "loadRatio": 0.65
+    "shortTermLoad": 28,
+    "longTermLoad": 39,
+    "loadRatio": 0.71
   },
   {
     "date": "2026-11-22",
     "comment": "Performance",
-    "shortTermLoad": 21,
+    "shortTermLoad": 24,
     "longTermLoad": 38,
-    "loadRatio": 0.55
+    "loadRatio": 0.63
   },
   {
     "date": "2026-11-23",
-    "comment": "Maintaining",
-    "shortTermLoad": 38,
+    "comment": "Optimized",
+    "shortTermLoad": 40,
     "longTermLoad": 40,
-    "loadRatio": 0.95
+    "loadRatio": 1
   },
   {
     "date": "2026-11-24",
-    "comment": "Maintaining",
-    "shortTermLoad": 32,
-    "longTermLoad": 39,
-    "loadRatio": 0.82
-  },
-  {
-    "date": "2026-11-25",
-    "comment": "Performance",
-    "shortTermLoad": 28,
-    "longTermLoad": 38,
-    "loadRatio": 0.73
-  },
-  {
-    "date": "2026-11-26",
     "comment": "Maintaining",
     "shortTermLoad": 34,
     "longTermLoad": 39,
     "loadRatio": 0.87
   },
   {
-    "date": "2026-11-27",
+    "date": "2026-11-25",
     "comment": "Performance",
     "shortTermLoad": 29,
     "longTermLoad": 38,
     "loadRatio": 0.76
   },
   {
+    "date": "2026-11-26",
+    "comment": "Maintaining",
+    "shortTermLoad": 35,
+    "longTermLoad": 39,
+    "loadRatio": 0.89
+  },
+  {
+    "date": "2026-11-27",
+    "comment": "Performance",
+    "shortTermLoad": 30,
+    "longTermLoad": 38,
+    "loadRatio": 0.78
+  },
+  {
     "date": "2026-11-28",
     "comment": "Performance",
-    "shortTermLoad": 25,
+    "shortTermLoad": 26,
     "longTermLoad": 38,
-    "loadRatio": 0.65
+    "loadRatio": 0.68
   },
   {
     "date": "2026-11-29",
@@ -680,9 +680,16 @@
   },
   {
     "date": "2026-11-30",
-    "comment": "Maintaining",
-    "shortTermLoad": 39,
+    "comment": "Optimized",
+    "shortTermLoad": 40,
     "longTermLoad": 40,
-    "loadRatio": 0.97
+    "loadRatio": 1
+  },
+  {
+    "date": "2026-12-01",
+    "comment": "Maintaining",
+    "shortTermLoad": 35,
+    "longTermLoad": 39,
+    "loadRatio": 0.89
   }
 ]
