@@ -691,5 +691,12 @@
     "shortTermLoad": 35,
     "longTermLoad": 39,
     "loadRatio": 0.89
+  },
+  {
+    "date": "2026-12-02",
+    "comment": "Performance",
+    "shortTermLoad": 30,
+    "longTermLoad": 38,
+    "loadRatio": 0.78
   }
 ]
