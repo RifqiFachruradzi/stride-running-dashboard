@@ -606,6 +606,13 @@
     "restingHeartRate": null,
     "sleepScore": null,
     "sleepDurationMinutes": null,
-    "stressLevel": 43
+    "stressLevel": 37
+  },
+  {
+    "date": "2026-12-08",
+    "restingHeartRate": null,
+    "sleepScore": null,
+    "sleepDurationMinutes": null,
+    "stressLevel": 38
   }
 ]
